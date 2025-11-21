@@ -1,0 +1,145 @@
+.navbar {
+    background-color:#FF90BC;
+    color:deeppink;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+}
+.Logo {
+    color:lemonchiffon;
+    font-size: 36px;
+    font-weight: 700;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.nav-link{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-link li a {
+    text-decoration: none;
+    color:aliceblue;
+    font-size: 18px;
+    border-radius: 5%;
+
+}
+.nav-link li a:hover{
+    background-color:lightskyblue;
+    color:deeppink;
+    text-decoration: underline;
+
+
+}
+.jumbotron {
+    background-color:deeppink;
+    color:white;
+    height:60vh;
+    padding: 1px;
+    text-align: center;
+}
+.jumbotron h1 {
+    font-size: 40px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 30px;
+}
+.jumbotron button {
+    background-color: khaki;
+    color:black;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+.new-section {
+    padding: 40px;
+    background: wheat;
+}
+.new-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-items: center;
+    align-items: start;
+}
+.card {
+    background: #FF90BC;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.card-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.card-body {
+    padding: 10px;
+}
+.new-section {
+    padding: 40px;
+    background: wheat;
+    text-align: center;
+}
+.card-img img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    display: block;
+}
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba (0, 0, 0, 0.2);
+}
+.footer {
+    background-color: deeppink;
+    color: bisque;
+    padding: 30px 20px 15px;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.footer-section h3{
+    margin-bottom: 10px;
+    color:bisque;
+}
+.footer-section p
+.footer-section li{
+    margin: 5px 0;
+    font-size: 16px;
+    color: floralwhite;
+}
+.footer-container ul{
+    list-style: none;
+    padding: 0;
+}
+.footer-section a{
+    text-decoration: none;
+    color: bisque;
+}
+.footer-section a:hover{
+    color:azure;
+}
+.footer-bottom {
+    color:bisque;
+}
